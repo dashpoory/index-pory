@@ -1,0 +1,331 @@
+body{
+    background-color: white;
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.img-heder{ 
+    width: 100%;
+    margin: auto;
+    margin-bottom: 18%;
+}
+.img-heder img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    position: fixed;
+    top: 0;
+    z-index: 70;
+    text-align: center;
+}
+.p-heder{
+    font-size: 4vw;
+    margin-left: 4%;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+    color: rgb(73, 42, 29);
+    text-shadow: 1px 1px 1px rgb(216, 126, 126);
+    line-height: 0.8;
+    float: left;
+    position: sticky;
+    top: 2.8%;
+    z-index: 70;
+}
+.p-hederul , ul{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: end;
+    position: sticky;
+    margin: 0;
+    top: 0; 
+    z-index: 100; 
+}
+.p-hederul li{
+    list-style: none;
+    border: 1px solid rgb(126, 220, 248);
+    margin: 2%;
+    padding: 2%;
+    font-size: 2vw;
+    background-color: aqua;
+    border-radius: 30px;
+    width: 100%;
+    height: auto;
+    
+}
+.p-hederul li:hover , a:hover{
+    background-color: rgb(226, 127, 127);
+    
+}
+.p-hederul li a{
+    color: rgb(4, 5, 7);
+    text-decoration: none;
+}
+.p-hederimg{
+    border-radius: 10%;
+    width: 100%;
+    height: auto;
+    display: block;
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    margin: 0;
+}
+.mp1{
+    width: 100%;
+    background-color: rgb(245, 184, 51);
+    margin: 0;
+    text-align: center;
+    border-top-left-radius: 5%;
+    border-top-right-radius: 5%;
+    position: sticky;
+    z-index: 90;
+}
+.matn1{
+    font-size: 2vw;
+    margin-top: 4%;
+    margin-bottom: 1%;
+    padding: 2%;
+    border: 0.09em solid black;
+    display: inline-block;
+    border-radius: 20%;
+}
+.matn2{
+    font-size: 2vw;
+    width: 50%;
+    display: inline-block;
+}
+.matn3{
+    font-size: 3vw;
+    text-align: left;
+    margin-left: 12%;
+    margin-bottom: 2px;
+}
+.felex1{
+    font-size: 2.5vw;
+}
+.felex12{
+    font-size: 1.5vw;
+}
+.felexall{
+    display: flex;
+    margin-left: 12%;
+    margin-right: 12%;
+    flex-wrap: nowrap;
+}
+.borr{
+    border: 0.09em solid black;
+    background-color: rgb(138, 245, 38);
+    margin: 3px;
+    width: 400px;
+    padding: 3px;
+    border-radius: 20px;
+}
+.borr2{
+    border: 0.09em solid black;
+    background-color: rgb(38, 128, 245);
+    margin: 3px;
+    width: 400px;
+    padding: 3px;
+    border-radius: 20px;
+    margin-bottom: 10%;
+}
+.felex2{
+    font-size: 2.5vw;
+    color: rgb(245, 184, 51);
+}
+.felex21{
+    font-size: 1.5vw;
+    color: rgb(245, 184, 51);
+}
+details {
+  width: 80%;
+  margin: 2% auto;
+  border: 0.09em solid black;
+  border-radius: 1em;
+  padding: 2%;
+  background-color: rgb(138, 132, 132);
+  transition: 0.5s;
+  position: sticky;
+  top: 0;
+  z-index: 95;
+  font-size: clamp(0.2em, 1.8vw, 1.4em);
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  background: orange;
+  padding: 2%;
+  border-radius: 0.5em;
+  list-style: none;
+  font-size: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+summary::after {
+  content: "▼";
+  font-size: 1em;
+  margin-right: 0.5em;
+  transition: 0.3s;
+}
+details[open]{
+    background-color: aqua;
+}
+details[open] summary::after {
+  content: "▲";
+} 
+.faq1{
+    background-color: rgb(164, 164, 164);
+    position: relative;
+    z-index: 90;
+    padding-top: 1%;
+}
+.faq1 h3{
+    font-size: 5vw;
+    margin-left: 9%;
+    margin-top: 0;
+}
+div.gallery{
+    padding-top: 3%;
+    padding-bottom: 3%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    position: relative;
+    top: 0;
+    z-index: 98;
+    background-color: rgb(228, 188, 240);
+}
+div.gallery-item{
+    margin: 5px;
+    border: 1px solid black;
+    width: calc(32% - 20px);
+    padding: 10px;
+    background-color: white;
+    border-radius: 2vw;
+}
+div.gallery-item:hover{
+    border: 1.5px solid #777;
+}
+div.gallery-item video{
+    width: 100%;
+    height: auto;
+}
+div.gallery-item div.desc{
+    padding: 2%;
+    text-align: center;
+    font-size: 2vw;
+}
+span{
+    font-weight: bold;
+    font-size: 3vw;
+    display: block;
+}
+@media only screen and (max-width: 768px) {
+    div.gallery-item{
+        width: calc(50% - 20px);
+    }
+}
+@media only screen and (max-width: 480px) {
+    div.gallery-item{
+        width: calc(100% - 20px);
+    }
+}
+div.picend{
+    background-color: white;
+    position: sticky;
+    top: 0;
+    z-index: 98;
+    text-align: center;
+    padding-bottom: 5%;
+}
+div.picend-pic1{
+    width: 100%;
+    margin: auto;
+}
+div.picend-pic1 img{
+    max-width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+div.picend h3{
+    text-align: center;
+    font-size: 3vw;
+    margin: 0;
+}
+div.picend p{
+    text-align: center;
+    font-size: 1.5vw;
+    margin: 1%;
+}
+div.picend h4{
+    text-align: center;
+    font-size: 1.5vw;
+    display: inline-block;
+    border: 1px solid black;
+    margin: 1%;
+    padding: 1.5%;
+    border-radius: 2vw;
+    background-color: black;
+    color: white;
+}
+div.footer-end{
+    background-color: rgb(86, 153, 236);
+    position: relative;
+    z-index: 99;
+}
+div.footer-pic{
+    width: 100%;
+    margin: auto;
+}
+div.footer-pic img{
+    max-width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    /* padding: 10%; */
+    border-radius: 3vw;
+    
+}
+div.footer-end h3{
+    font-size: 4vw;
+    padding-left: 10%;
+    width: 15%;
+    margin: 0;
+    color: white;
+}
+div.footer-end p{
+     font-size: 1vw;
+    padding-left: 10%;
+    width: 15%;
+    margin: 0;
+    color: white;
+    padding-bottom: 7%;
+}
+div.footer-end2{
+    background-color: rgb(149, 195, 250);
+    position: relative;
+    z-index: 99;
+}
+div.footer-end2 h3{
+    margin: 0;
+    padding-top: 7%;
+    padding-left: 10%;
+    font-size: 2vw;
+}
+div.footer-end2 h4{
+    margin: 0;
+    padding-left: 10%;
+    font-size: 1.5vw;
+}
+div.footer-end2 p{
+   margin: 0;
+    padding-left: 10%;
+    padding-top: 2%;
+    font-size: 1.5vw; 
+    width: 50%;
+}
